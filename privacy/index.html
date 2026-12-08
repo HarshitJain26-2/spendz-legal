@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Spendz</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../">
+        <span class="brand-mark">S</span>
+        <span>Spendz</span>
+      </a>
+      <nav class="nav" aria-label="Legal navigation">
+        <a class="active" href="../privacy/">Privacy Policy</a>
+        <a href="../terms/">Terms of Service</a>
+        <a href="../delete-account/">Account Deletion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <span class="badge">Privacy Policy</span>
+    <h1>Spendz Privacy Policy</h1>
+    <p class="meta">
+      <strong>App:</strong> Spendz &middot;
+      <strong>Publisher:</strong> Harshit Jain &middot;
+      <strong>Effective Date:</strong> December 8, 2026
+    </p>
+
+    <p style="margin-top: 16px;">
+      This Privacy Policy explains how <strong>Harshit Jain</strong> (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) collects,
+      stores, uses, and deletes information when you use the <strong>Spendz</strong> mobile and web application.
+    </p>
+
+    <h2>1. Information We Collect</h2>
+    <ul>
+      <li>
+        <strong>Account Information:</strong> Email address, display name, and optional phone number
+        used for authentication and profile display.
+      </li>
+      <li>
+        <strong>Personal Financial Records (Local by Default):</strong> Accounts, balances, expenses,
+        income, transfers, categories, friends, and 1-on-1 friend splits are stored locally on your
+        device by default (SQLite on Android and browser <code>localStorage</code> on Web), scoped to your account ID.
+      </li>
+      <li>
+        <strong>Optional Personal Cloud Backup &amp; Sync:</strong> Personal cloud backup is
+        <strong>OFF by default</strong>. Your personal financial records are uploaded to your private
+        Supabase account only if you explicitly confirm <em>&ldquo;Upload My Data to Cloud&rdquo;</em>.
+        Automatic background synchronization is separately opt-in and can be paused or turned off at any time.
+      </li>
+      <li>
+        <strong>Shared Group Data (Compulsory Cloud):</strong> Shared groups, group memberships,
+        invite codes, group expenses, and group settlements are stored and synchronized via Supabase
+        so group members can collaborate in real time.
+      </li>
+      <li>
+        <strong>Camera Permission:</strong> Used solely when you choose to scan a group invite QR
+        code. Spendz does not store or upload photos or video.
+      </li>
+    </ul>
+
+    <h2>2. Local-First Storage vs. Cloud Storage</h2>
+    <p>
+      Spendz is designed around local-first personal finance tracking:
+    </p>
+    <ul>
+      <li>Every personal account, transaction, transfer, category, friend, and 1-on-1 split is saved locally on your device first.</li>
+      <li>If you do not enable Cloud Backup &amp; Sync, your personal financial records remain on your device and are not uploaded to the cloud.</li>
+      <li>If you opt into Cloud Backup &amp; Sync, you may also restore your personal backup to another signed-in device or delete your personal cloud backup at any time.</li>
+      <li>Shared Groups always use Supabase cloud storage so all participants stay synchronized.</li>
+    </ul>
+
+    <h2>3. Third-Party Services &amp; Data Sharing</h2>
+    <p>
+      Spendz does not sell your personal information and does not include third-party advertising SDKs or analytics trackers.
+      Spendz uses <strong>Supabase</strong> as its backend service provider for user authentication, PostgreSQL cloud storage,
+      and realtime group synchronization.
+    </p>
+    <p>
+      Shared group records are visible to other authenticated members of the same group that you create or join.
+    </p>
+
+    <h2>4. Security Practices</h2>
+    <ul>
+      <li>Authentication session tokens are stored using platform-provided storage (Expo SecureStore on Android).</li>
+      <li>Network communication with Supabase uses HTTPS/TLS.</li>
+      <li>Cloud database tables enforce PostgreSQL Row Level Security (RLS) policies to restrict personal records to your authenticated user ID and group records to authorized group members.</li>
+      <li>On Android, system Auto Backup is disabled (<code>allowBackup=false</code>) so local SQLite financial databases are not automatically copied by device backup services.</li>
+    </ul>
+
+    <h2>5. Data Retention &amp; Deletion</h2>
+    <ul>
+      <li>
+        <strong>Delete Personal Cloud Backup:</strong> Inside Spendz under
+        <em>Settings &rarr; Cloud Backup &amp; Sync &rarr; Delete My Cloud Backup</em>, you can permanently delete
+        your personal cloud backup while keeping your local device data and Shared Groups intact.
+      </li>
+      <li>
+        <strong>Delete Local Data:</strong> Inside Spendz under <em>Settings &rarr; Reset All Data</em>
+        (or by uninstalling the app), you can clear local personal records stored on your device.
+      </li>
+      <li>
+        <strong>Delete Account:</strong> Inside Spendz under <em>Settings &rarr; Delete Account</em>,
+        or via our <a href="../delete-account/">Account Deletion page</a>, you can permanently delete your
+        authentication account, profile, and personal data. To preserve financial accuracy for other
+        participants, shared group expense history is retained with your member display name anonymized
+        (<em>&ldquo;Deleted User&rdquo;</em>) and group ownership transferred if needed.
+      </li>
+    </ul>
+
+    <h2>6. Contact Us</h2>
+    <p>
+      If you have questions about this Privacy Policy or your data, contact <strong>Harshit Jain</strong> at
+      <a href="mailto:traksupportforyou@gmail.com">traksupportforyou@gmail.com</a>.
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 Harshit Jain &mdash; Spendz</span>
+      <span>Support: <a href="mailto:traksupportforyou@gmail.com">traksupportforyou@gmail.com</a></span>
+    </div>
+  </footer>
+</body>
+</html>
